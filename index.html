@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nayana Saranya | Software Developer</title>
+<meta name="description" content="Nayana Saranya, software developer: React, TypeScript, REST API integration and Figma UI design.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saranyadev123.github.io/">
+<meta property="og:image" content="https://saranyadev123.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://saranyadev123.github.io/">
+<meta property="og:title" content="Nayana Saranya | Software Developer">
+<meta property="og:description" content="Software developer at Ritzzpay Services LLP: React, TypeScript, REST API integration and Figma UI design. Open to Software Developer roles.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ENS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f172a;--text:#334155;--soft:#5b6b80;--accent:#1d4ed8;--accent-dark:#1e40af;--tint:#eef2fd;--mist:#f8fafc;--line:#e2e8f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.7 Inter,"Segoe UI",system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--ink);font-weight:700;line-height:1.2;letter-spacing:-.02em;margin:0}
+h1,h2{text-wrap:balance}
+p{margin:0 0 16px;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+[id]{scroll-margin-top:72px}
+.wrap{width:min(1080px,100% - 48px);margin:auto}
+.eyebrow,.label{font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px}
+.eyebrow{color:var(--accent)}
+.label{color:var(--soft)}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;gap:32px;min-height:64px}
+nav b{margin-right:auto;font-weight:600;color:var(--ink)}
+nav a{font-size:.95rem;font-weight:500;text-decoration:none}
+nav a:hover{color:var(--accent)}
+nav .btn{padding:8px 16px;font-size:.9rem;font-weight:600;color:#fff}
+nav .btn:hover{color:#fff}
+
+/* Buttons */
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:600;font-size:.97rem;text-decoration:none;padding:12px 22px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;white-space:nowrap}
+.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#cbd5e1}
+.btn.ghost:hover{border-color:var(--ink)}
+
+/* Hero */
+.hero{padding:112px 0 104px}
+.hero .wrap{display:grid;grid-template-columns:1.45fr 1fr;gap:72px;align-items:center}
+h1{font-size:clamp(2.3rem,4.6vw,3.4rem);line-height:1.12;letter-spacing:-.03em}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:.85rem;font-weight:500;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 12px;margin:0 0 24px}
+.status i{width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+.hero .intro{font-size:1.15rem;max-width:36em;margin:24px 0 36px}
+.glance{border:1px solid var(--line);border-radius:12px;padding:8px 28px;background:var(--mist)}
+.glance div{padding:16px 0;border-top:1px solid var(--line)}
+.glance div:first-child{border-top:0}
+.glance dt{font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.glance dd{margin:4px 0 0;font-weight:500;color:var(--ink)}
+
+/* Sections */
+section{padding:104px 0}
+.tinted{background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.head{max-width:40em;margin-bottom:56px}
+.head h2{font-size:clamp(1.9rem,3.4vw,2.5rem);margin-bottom:14px}
+.head p{font-size:1.1rem;color:var(--soft);margin:0}
+
+/* Skills */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cards article{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+.cards h3{font-size:1.1rem;margin-bottom:10px}
+.cards p{font-size:.95rem;color:var(--soft)}
+.cards .keys{margin:auto 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:.9rem;font-weight:500;color:var(--ink)}
+
+/* Projects */
+.project{display:grid;grid-template-columns:5fr 6fr;gap:24px 72px;padding:48px 0;border-top:1px solid var(--line)}
+.project:last-of-type{border-bottom:1px solid var(--line)}
+.project h3{font-size:1.5rem;margin-bottom:12px}
+.badge{display:inline-block;margin-left:10px;padding:2px 10px;border-radius:999px;background:var(--tint);color:var(--accent-dark);font-size:.75rem;font-weight:600;letter-spacing:0;vertical-align:4px}
+.facts{margin:24px 0 0;font-size:.93rem}
+.facts div{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.facts dt{font-weight:600;color:var(--ink)}
+.facts dd{margin:0;color:var(--soft)}
+.points{list-style:none;margin:0;padding:0}
+.points li{position:relative;padding-left:24px;margin-bottom:12px}
+.points li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:2px;background:var(--accent)}
+
+/* Education */
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin:0}
+.edu div{padding:20px 0;border-top:1px solid var(--line)}
+.edu dt{font-weight:600;color:var(--ink)}
+.edu dd{margin:4px 0 0;color:var(--soft)}
+
+/* Contact */
+.contact{background:var(--ink);color:#cbd5e1;padding:104px 0 40px}
+.contact .eyebrow{color:#93c5fd}
+.contact h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.5rem);max-width:22em;margin-bottom:14px}
+.contact p{font-size:1.1rem;max-width:40em}
+.contact .actions{margin-top:32px}
+.contact .btn{background:#fff;border-color:#fff;color:var(--ink)}
+.contact .btn:hover{background:#e2e8f0;border-color:#e2e8f0}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:#475569}
+.contact .btn.ghost:hover{border-color:#fff}
+.contact a:focus-visible{outline-color:#fff}
+footer{margin-top:96px;padding-top:24px;border-top:1px solid #1e293b;font-size:.88rem;color:#94a3b8}
+
+@media(max-width:960px){
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .hero .wrap,.project,.edu{grid-template-columns:1fr}
+  .hero .wrap{gap:48px}
+  .project{gap:20px}
+  section{padding:80px 0}
+  .hero{padding:72px 0}
+}
+@media(max-width:560px){
+  .wrap{width:min(1080px,100% - 40px)}
+  .cards{grid-template-columns:1fr}
+  nav .wrap{gap:20px}
+  nav b{font-size:.95rem}
+  nav a{font-size:.9rem}
+  nav .sm-hide{display:none}
+  section{padding:64px 0}
+  .hero{padding:56px 0 64px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Nayana Saranya</b>
+  <a class="sm-hide" href="#skills">Skills</a>
+  <a href="#work">Projects</a>
+  <a class="sm-hide" href="#education">Education</a>
+  <a class="sm-hide" href="#contact">Contact</a>
+  <a class="btn" href="resume.pdf" download>Resume</a>
+</div></nav>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="status"><i></i>Open to Software Developer roles</p>
+    <h1>Hi, I'm Nayana Saranya, a software developer.</h1>
+    <p class="intro">At Ritzzpay Services LLP, I work on web and mobile application projects. I design screens in Figma, build them in React and TypeScript, and integrate them with backend APIs. I have full stack web development training and foundational knowledge of Python, JavaScript and SQL.</p>
+    <div class="actions">
+      <a class="btn" href="#work">View projects</a>
+      <a class="btn ghost" href="resume.pdf" download>Download resume</a>
+    </div>
+  </div>
+  <dl class="glance">
+    <div><dt>Current role</dt><dd>Software Developer, Ritzzpay Services LLP</dd></div>
+    <div><dt>Core skills</dt><dd>React, TypeScript, REST APIs, Figma</dd></div>
+    <div><dt>Projects</dt><dd>3 at Ritzzpay: 2 web applications and 1 mobile app</dd></div>
+    <div><dt>Education</dt><dd>B.Tech, Electronics and Communication Engineering, 2024</dd></div>
+  </dl>
+</div></div>
+
+<section id="skills" class="tinted"><div class="wrap">
+  <div class="head">
+    <p class="eyebrow">What I do</p>
+    <h2>Skills</h2>
+  </div>
+  <div class="cards">
+    <article>
+      <h3>Frontend development</h3>
+      <p>Building application screens in React and TypeScript, with reusable components and form handling.</p>
+      <p class="keys">React, TypeScript, Vite, Material UI, HTML, CSS</p>
+    </article>
+    <article>
+      <h3>API integration</h3>
+      <p>Connecting application screens to backend REST APIs, with validated forms.</p>
+      <p class="keys">Axios, REST APIs, React Hook Form, Zod</p>
+    </article>
+    <article>
+      <h3>UI/UX design</h3>
+      <p>Designing web and mobile screens, design systems and interactive prototypes.</p>
+      <p class="keys">Figma, wireframing, prototyping, design systems, user flows</p>
+    </article>
+    <article>
+      <h3>Programming and tools</h3>
+      <p>Foundational programming, and Git-based workflows with the team.</p>
+      <p class="keys">Python, JavaScript, SQL, Git, GitHub, Gitea, VS Code</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="head">
+    <p class="eyebrow">Work</p>
+    <h2>Projects</h2>
+    <p>Projects from my work at Ritzzpay Services LLP, and one training project.</p>
+  </div>
+
+  <article class="project">
+    <div>
+      <p class="label">Web application · Ritzzpay</p>
+      <h3>ZMS Tax &amp; Accounts</h3>
+      <p>An accounting web application for master data, GST, TDS, vouchers and reports. I worked on the Master Data module.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>UI design, React development, API integration</dd></div>
+        <div><dt>Stack</dt><dd>Figma, React, TypeScript, Vite, React Router, i18n, Gitea</dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="label">What I did</p>
+      <ul class="points">
+        <li>Designed accounting portal screens, dashboards and wireframes in Figma using reusable components.</li>
+        <li>Converted the designs into React and TypeScript screens.</li>
+        <li>Integrated the screens with APIs developed by the backend team.</li>
+        <li>Updated designs and layouts to meet project and UAT requirements.</li>
+        <li>Used Git to push code to the team's Gitea repository.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <div>
+      <p class="label">Web application · Ritzzpay</p>
+      <h3>Financial Product Recommendation Engine</h3>
+      <p>A web application that captures applicant, financial and employment details and presents suitable financial products.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>UI design, React development, API integration</dd></div>
+        <div><dt>Stack</dt><dd>Figma, React, TypeScript, Vite, Material UI, React Hook Form, Zod, Axios, Gitea</dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="label">What I did</p>
+      <ul class="points">
+        <li>Designed the application screens in Figma.</li>
+        <li>Converted the designs into React and TypeScript screens, including UI implementation and form handling.</li>
+        <li>Connected the screens to backend APIs and pushed code to Gitea.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <div>
+      <p class="label">Mobile app · Ritzzpay</p>
+      <h3>HealthyPaisa<span class="badge">In progress</span></h3>
+      <p>A family finance app for budgeting, expenses and savings, for Android and iOS.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>UI/UX design</dd></div>
+        <div><dt>Stack</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="label">What I did</p>
+      <ul class="points">
+        <li>Designed Android and iOS screens for budgeting, expense and savings features.</li>
+        <li>Created and refined design system elements, reusable components and interactive prototypes.</li>
+        <li>Mapped user journeys, prepared screen lists and audited prototypes for missing screens and inconsistencies.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <div>
+      <p class="label">Training project</p>
+      <h3>Gaming Site UI</h3>
+      <p>A responsive homepage for a gaming website.</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>Design and development</dd></div>
+        <div><dt>Stack</dt><dd>HTML, CSS</dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="label">What I did</p>
+      <ul class="points">
+        <li>Built a hero section, search bar, game cards and hover effects.</li>
+        <li>Laid out the page with CSS Grid and Flexbox so it works on all screen sizes.</li>
+      </ul>
+    </div>
+  </article>
+</div></section>
+
+<section id="education" class="tinted"><div class="wrap">
+  <div class="head">
+    <p class="eyebrow">Background</p>
+    <h2>Education and training</h2>
+  </div>
+  <dl class="edu">
+    <div><dt>B.Tech, Electronics and Communication Engineering</dt><dd>Sasi Institute of Technology and Engineering, Tadepalligudem<br>2020 – 2024 · CGPA 7.4</dd></div>
+    <div><dt>Full Stack Web Development</dt><dd>10000 Coders, Hyderabad</dd></div>
+    <div><dt>Certifications</dt><dd>AWS Cloud Foundations and Architecture (AICTE-EduSkills)<br>Python, SQL and HTML (Great Learning)<br>Communication Systems Modelling using MATLAB and Simulink</dd></div>
+    <div><dt>Academic project · Nov 2023 – Mar 2024</dt><dd>A Novel DGS Patch Antenna for Satellite Applications: a compact patch antenna using a Defected Ground Structure, aimed at improving bandwidth, gain and radiation efficiency</dd></div>
+  </dl>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h2>Have a software role to fill? Let's talk.</h2>
+  <p>I'm looking for Software Developer or Associate Software Engineer roles.</p>
+  <div class="actions">
+    <a class="btn" href="mailto:reddysaranya5982@gmail.com">reddysaranya5982@gmail.com</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/saranya-nayana-a060b92b4/">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/saranyadev123">GitHub</a>
+  </div>
+  <footer>Nayana Saranya · Software Developer</footer>
+</div></section>
+</main>
+
+</body>
+</html>
