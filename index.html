@@ -49,7 +49,7 @@ nav b{margin-right:auto;font-weight:600;color:var(--ink)}
 nav a{font-size:.95rem;font-weight:500;text-decoration:none}
 nav a:not(.btn){position:relative;padding:4px 0;transition:color .2s}
 nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
-nav a:not(.btn):hover,nav a.active{color:var(--accent)}
+nav a:not(.btn):hover,nav a:not(.btn).active{color:var(--accent)}
 nav a:not(.btn):hover::after,nav a.active::after{transform:scaleX(1)}
 nav .btn{padding:8px 16px;font-size:.9rem}
 
@@ -158,7 +158,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid #1e293b;font-size:.
   nav a{font-size:.9rem}
   nav .sm-hide{display:none}
   .hero .actions .btn{flex:1 1 auto;text-align:center}
-  .contact .actions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .contact .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .contact .actions .btn{padding:12px 8px;font-size:.92rem;text-align:center}
   .contact .actions .btn:first-child{grid-column:1/-1}
   section{padding:64px 0}
@@ -184,8 +184,7 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid #1e293b;font-size:.
   <a class="sm-hide" href="#skills">Skills</a>
   <a href="#work">Projects</a>
   <a class="sm-hide" href="#education">Education</a>
-  <a class="sm-hide" href="#contact">Contact</a>
-  <a class="btn" href="resume.pdf" download>Resume</a>
+  <a class="btn" href="#contact">Contact me</a>
 </div></nav>
 
 <main>
@@ -339,10 +338,9 @@ footer{margin-top:96px;padding-top:24px;border-top:1px solid #1e293b;font-size:.
 <section id="contact" class="contact"><div class="wrap">
   <p class="eyebrow reveal">Contact</p>
   <h2 class="reveal" style="--d:.06s">Have a software role to fill? Let's talk.</h2>
-  <p class="reveal" style="--d:.12s">Email is the quickest way to reach me. You can also download my resume or connect with me on LinkedIn.</p>
+  <p class="reveal" style="--d:.12s">Email is the quickest way to reach me. You can also connect with me on LinkedIn or see my code on GitHub.</p>
   <div class="actions reveal" style="--d:.18s">
     <a class="btn" href="mailto:reddysaranya5982@gmail.com">reddysaranya5982@gmail.com</a>
-    <a class="btn ghost" href="resume.pdf" download>Resume<span class="arr down" aria-hidden="true">↓</span></a>
     <a class="btn ghost" href="https://www.linkedin.com/in/saranya-nayana-a060b92b4/">LinkedIn</a>
     <a class="btn ghost" href="https://github.com/saranyadev123">GitHub</a>
   </div>
@@ -365,7 +363,7 @@ if ('IntersectionObserver' in window) {
   items.forEach(el => reveal.observe(el));
 
   // Highlight the menu link for the section being read
-  const links = document.querySelectorAll('nav a[href^="#"]');
+  const links = document.querySelectorAll('nav a[href^="#"]:not(.btn)');
   const spy = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
